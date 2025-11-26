@@ -1,0 +1,7 @@
+users:
+  - name: charlie
+    roles: [admin, auditor]
+  - name: alice
+    roles: [readonly, developer]
+  - name: bob
+    roles: [readonly]
